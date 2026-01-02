@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Yapay Zeka Destekli Yalan Haber Tespiti",
+  "description": "Metin veya URL'den haber makalelerini analiz eden gelişmiş bir araç. Olası yanlış bilgileri tespit ederek anında güvenilirlik analizi, güven puanı ve temel göstergelerin bir dökümünü sunar.",
+  "requestFramePermissions": []
+}
